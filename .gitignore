@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+outputs/
+checkpoints/
+*.ckpt
+*.pt
+.DS_Store
+wandb/
+results_*.log

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shared-mask-rdrop"
+version = "0.1.0"
+description = "Configurable-sharing R-Drop consistency training for low-resource Whisper LoRA fine-tuning"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

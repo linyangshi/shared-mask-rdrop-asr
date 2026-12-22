@@ -1,0 +1,13 @@
+# Recommended main-method config: Indonesian, encoder computed once per step,
+# decoder branches sample independently.
+lang: id
+share_mode: encoder_only
+lam: 0.7
+steps: 500
+warmup_steps: 50
+lr: 0.001
+weight_decay: 0.01
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.1
+seeds: [42, 43, 44, 45, 46]  # >=5 seeds per the paper's P0-2 TODO
